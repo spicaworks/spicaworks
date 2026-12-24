@@ -8,6 +8,7 @@ Local-first desktop software, Rust systems audio, and zero-telemetry utilities.
 
 | Project | Stack | Highlights |
 | :--- | :--- | :--- |
+| **[pureboard](https://github.com/spicaworks/pureboard)** | `Rust` · `Windows TSF` · `Direct2D` | Local-first Windows Chinese & English IME — out-of-process 1 MB daemon, pure-Rust 5.08M INT8 Tiny-Transformer (`AVX2+FMA`), 863K lexicon, zero-disruption English ghost assist, backspace-to-revert learning. |
 | **[sonora-player](https://github.com/spicaworks/sonora-player)** | `Rust` · `Tauri v2` · `Vanilla ES` | High-resolution local music player for Windows — WASAPI Exclusive (Push/Event), native DSD64/128/256, Roon-style Signal Path, 60 fps spectrum/VU, zero-npm frontend. |
 | **[otp-guard](https://github.com/spicaworks/otp-guard)** | `Chrome MV3` · `JavaScript` | Zero-dependency, offline-only extension that stops Chrome Password Manager from saving SMS/email/2FA/CAPTCHA codes over real passwords. |
 | **[aistudio-zh-extension](https://github.com/spicaworks/aistudio-zh-extension)** | `Chrome MV3` · `JavaScript` | Offline-only Simplified Chinese UI localization for Google AI Studio without altering prompts, conversations, or code blocks. |
@@ -16,7 +17,6 @@ Local-first desktop software, Rust systems audio, and zero-telemetry utilities.
 
 ## In the Workshop
 
-- **Pure-Rust Windows TSF local privacy IME** — Exploring an out-of-process IPC daemon paired with a lightweight Chinese Tiny-Transformer constrained lattice decoder.
 - **Clean-room manga CV & deterministic typesetting tools** — Modular Apache-2.0 utilities for layout analysis, non-destructive patching, and E-Ink EPUB optimization.
 
 ---
